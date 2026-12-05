@@ -158,7 +158,7 @@ export function createDust() {
     if (!count) return;
 
     const geometry = new THREE.TetrahedronGeometry(0.08, 0);
-    const material = new THREE.MeshBasicMaterial({ color: 0xffdd6e6, transparent: true, opacity: 0.8 });
+    const material = new THREE.MeshBasicMaterial({ color: 0xffd6e6, transparent: true, opacity: 0.8 });
     const instanced = makeInstancedMesh(geometry, material, count);
 
     for (let i = 0; i < count; i++) {
