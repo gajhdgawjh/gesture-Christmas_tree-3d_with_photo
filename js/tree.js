@@ -142,8 +142,8 @@ function createStar() {
     geometry.center();
 
     const material = new THREE.MeshStandardMaterial({
-        color: 0xffdd88,
-        emissive: 0xffaa00, emissiveIntensity: 1.0,
+        color: 0xffffff,
+        emissive:0xff9ec4, emissiveIntensity: 1.0,
         metalness: 1.0, roughness: 0,
     });
 
@@ -158,7 +158,7 @@ export function createDust() {
     if (!count) return;
 
     const geometry = new THREE.TetrahedronGeometry(0.08, 0);
-    const material = new THREE.MeshBasicMaterial({ color: 0xffeebb, transparent: true, opacity: 0.8 });
+    const material = new THREE.MeshBasicMaterial({ color: 0xffdd6e6, transparent: true, opacity: 0.8 });
     const instanced = makeInstancedMesh(geometry, material, count);
 
     for (let i = 0; i < count; i++) {
